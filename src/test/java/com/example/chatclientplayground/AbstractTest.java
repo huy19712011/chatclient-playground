@@ -7,7 +7,7 @@ import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest(properties = {
-        "spring.profiles.active=openrouter"
+        "spring.profiles.active=ollama"
 })
 @TestInstance(TestInstance.Lifecycle.PER_CLASS)
 public class AbstractTest {
